@@ -9,7 +9,7 @@
 Logbook Registry Editor'a katkıda bulunmak istediğiniz için teşekkürler.
 
 ### Başlamadan önce
-- Büyük değişiklikler için önce bir [issue](https://github.com/smyrna-pergamum/logbook-registry-editor/issues) açıp yaklaşımı tartışın.
+- Büyük değişiklikler için önce bir [issue](https://github.com/DavidSAkbulut/logbook-registry-editor/issues) açıp yaklaşımı tartışın.
 - Güvenlik açıklarını herkese açık issue olarak değil, **Security → Report a vulnerability** üzerinden bildirin.
 
 ### Geliştirme ortamı
@@ -48,7 +48,7 @@ cargo test --lib
 Danke, dass du zum Logbook Registry Editor beitragen möchtest.
 
 ### Bevor du anfängst
-- Größere Änderungen bitte zuerst in einem [Issue](https://github.com/smyrna-pergamum/logbook-registry-editor/issues) besprechen.
+- Größere Änderungen bitte zuerst in einem [Issue](https://github.com/DavidSAkbulut/logbook-registry-editor/issues) besprechen.
 - Sicherheitslücken nicht öffentlich melden, sondern über **Security → Report a vulnerability**.
 
 ### Entwicklungsumgebung

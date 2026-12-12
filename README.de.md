@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/logbook-registry-editor?color=2D7659&label=Release" alt="Neueste Version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/smyrna-pergamum/logbook-registry-editor?color=2D7659" alt="Lizenz: MIT"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/logbook-registry-editor?color=2D7659&label=Release" alt="Neueste Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DavidSAkbulut/logbook-registry-editor?color=2D7659" alt="Lizenz: MIT"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-173C33" alt="Plattform: Windows 10/11">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/smyrna-pergamum/logbook-registry-editor/total?color=2D7659" alt="Downloads"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/DavidSAkbulut/logbook-registry-editor/total?color=2D7659" alt="Downloads"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><b>⬇ Für Windows herunterladen</b></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><b>⬇ Für Windows herunterladen</b></a>
   &nbsp;·&nbsp; <a href="#funktionen">Funktionen</a>
   &nbsp;·&nbsp; <a href="#schnellstart">Schnellstart</a>
   &nbsp;·&nbsp; <a href="#plattformunterstützung">Plattformunterstützung</a>
@@ -55,7 +55,7 @@ Unterstützte Werttypen:
 
 ## Schnellstart
 
-Installieren Sie die App aus dem neuesten [Release](https://github.com/smyrna-pergamum/logbook-registry-editor/releases), dann:
+Installieren Sie die App aus dem neuesten [Release](https://github.com/DavidSAkbulut/logbook-registry-editor/releases), dann:
 
 1. Öffnen Sie den **Logbook Registry Editor**.
 2. Geben Sie in der Adressleiste einen Hive-Pfad wie `HKCU\Software` ein und drücken Sie Enter.
@@ -72,7 +72,7 @@ Die Benutzeroberfläche läuft im Browser-Vorschaumodus unter `http://127.0.0.1:
 
 ## Installation
 
-Vorgefertigte Installationsdateien werden auf der [Releases](https://github.com/smyrna-pergamum/logbook-registry-editor/releases)-Seite veröffentlicht:
+Vorgefertigte Installationsdateien werden auf der [Releases](https://github.com/DavidSAkbulut/logbook-registry-editor/releases)-Seite veröffentlicht:
 
 - **Windows:** NSIS-`.exe`-Installer + `.msi`
 - **Linux:** `.deb`, `.rpm`, `.AppImage`
@@ -153,7 +153,7 @@ Geplante Lösungen siehe [Roadmap](#roadmap).
 
 ## Roadmap
 
-Geplante Funktionen. Pläne können sich ändern; Ideen und Stimmen sind willkommen in [Issues](https://github.com/smyrna-pergamum/logbook-registry-editor/issues).
+Geplante Funktionen. Pläne können sich ändern; Ideen und Stimmen sind willkommen in [Issues](https://github.com/DavidSAkbulut/logbook-registry-editor/issues).
 
 | Status | Ziel |
 |---|---|
@@ -188,7 +188,7 @@ Sicherheitslücken bitte nicht als öffentliches Issue melden, sondern über Git
 
 ## Änderungsprotokoll
 
-### Unveröffentlicht: Audit-Korrekturen ([PR #1](https://github.com/smyrna-pergamum/logbook-registry-editor/pull/1), in `main` zusammengeführt)
+### Unveröffentlicht: Audit-Korrekturen ([PR #1](https://github.com/DavidSAkbulut/logbook-registry-editor/pull/1), in `main` zusammengeführt)
 
 **Kritisch**
 - Die Befehle zum Schreiben, Löschen und Wiederherstellen haben **nichts in die Registry geschrieben**, aber „Value saved / deleted / restored“ gemeldet und im Protokoll als erfolgreich verbucht. Auch die Sicherungsdatei wurde nie angelegt (nur ein Dateiname erzeugt). Jetzt laufen echte winreg-Operationen über `editor.rs` + `platform/windows.rs`; kann die Sicherung nicht geschrieben werden, wird die Änderung abgebrochen; fehlgeschlagene Versuche werden als `ok: false` protokolliert.

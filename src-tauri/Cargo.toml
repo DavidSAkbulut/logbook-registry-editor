@@ -7,7 +7,7 @@ edition = "2021"
 # slice::as_chunks (regfile.rs, model.rs) is stable since 1.88.
 rust-version = "1.88"
 license = "MIT"
-repository = "https://github.com/smyrna-pergamum/logbook-registry-editor"
+repository = "https://github.com/DavidSAkbulut/logbook-registry-editor"
 
 [lib]
 name = "logbook_lib"

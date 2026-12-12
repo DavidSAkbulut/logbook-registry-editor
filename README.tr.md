@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/logbook-registry-editor?color=2D7659&label=sürüm" alt="En son sürüm"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/smyrna-pergamum/logbook-registry-editor?color=2D7659" alt="Lisans: MIT"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/logbook-registry-editor?color=2D7659&label=sürüm" alt="En son sürüm"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DavidSAkbulut/logbook-registry-editor?color=2D7659" alt="Lisans: MIT"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-173C33" alt="Platform: Windows 10/11">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/smyrna-pergamum/logbook-registry-editor/total?color=2D7659" alt="İndirme sayısı"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/DavidSAkbulut/logbook-registry-editor/total?color=2D7659" alt="İndirme sayısı"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><b>⬇ Windows için indirin</b></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><b>⬇ Windows için indirin</b></a>
   &nbsp;·&nbsp; <a href="#özellikler">Özellikler</a>
   &nbsp;·&nbsp; <a href="#hızlı-başlangıç">Hızlı başlangıç</a>
   &nbsp;·&nbsp; <a href="#platform-desteği">Platform desteği</a>
@@ -55,7 +55,7 @@ Desteklenen değer tipleri:
 
 ## Hızlı başlangıç
 
-Uygulamayı en son [sürümden](https://github.com/smyrna-pergamum/logbook-registry-editor/releases) yükleyin, sonra:
+Uygulamayı en son [sürümden](https://github.com/DavidSAkbulut/logbook-registry-editor/releases) yükleyin, sonra:
 
 1. **Logbook Registry Editor'ı** açın.
 2. Adres çubuğuna `HKCU\Software` gibi bir hive yolu yazın ve Enter'a basın.
@@ -72,7 +72,7 @@ Arayüz `http://127.0.0.1:5173` adresinde tarayıcı önizleme modunda çalış�
 
 ## Kurulum
 
-Önceden derlenmiş kurulum dosyaları [Releases](https://github.com/smyrna-pergamum/logbook-registry-editor/releases) sayfasında yayınlanmaktadır:
+Önceden derlenmiş kurulum dosyaları [Releases](https://github.com/DavidSAkbulut/logbook-registry-editor/releases) sayfasında yayınlanmaktadır:
 
 - **Windows:** NSIS `.exe` kurulum dosyası + `.msi`
 - **Linux:** `.deb`, `.rpm`, `.AppImage`
@@ -153,7 +153,7 @@ Planlanan çözümler için bkz. [Yol haritası](#yol-haritası).
 
 ## Yol haritası
 
-Planlanan özellikler. Planlar değişebilir; fikir ve oylarınız için [Issues](https://github.com/smyrna-pergamum/logbook-registry-editor/issues) sayfasına göz atabilirsiniz.
+Planlanan özellikler. Planlar değişebilir; fikir ve oylarınız için [Issues](https://github.com/DavidSAkbulut/logbook-registry-editor/issues) sayfasına göz atabilirsiniz.
 
 | Durum | Hedef |
 |---|---|
@@ -188,7 +188,7 @@ Güvenlik açığı bulduysanız lütfen herkese açık issue yerine GitHub'ın 
 
 ## Değişiklik günlüğü
 
-### Yayınlanmamış — denetim düzeltmeleri ([PR #1](https://github.com/smyrna-pergamum/logbook-registry-editor/pull/1), `main`'e birleştirildi)
+### Yayınlanmamış — denetim düzeltmeleri ([PR #1](https://github.com/DavidSAkbulut/logbook-registry-editor/pull/1), `main`'e birleştirildi)
 
 **Kritik**
 - Yazma, silme ve geri yükleme komutları registry'ye **hiçbir şey yazmıyordu**, ancak "Value saved / deleted / restored" mesajı döndürüyor ve denetim kaydına başarılı olarak geçiyordu. Yedek dosyası da hiç oluşturulmuyordu (yalnızca dosya adı üretiliyordu). Artık `editor.rs` + `platform/windows.rs` ile gerçek winreg işlemleri yapılıyor; yedek yazılamazsa değişiklik iptal ediliyor; başarısız denemeler `ok: false` olarak kaydediliyor.

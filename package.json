@@ -5,7 +5,7 @@
   "description": "Logbook Registry Editor - safe Windows Registry editor with automatic .reg backups; offline .reg viewer on Linux and macOS",
   "type": "module",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/smyrna-pergamum/logbook-registry-editor.git" },
+  "repository": { "type": "git", "url": "https://github.com/DavidSAkbulut/logbook-registry-editor.git" },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",

@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/logbook-registry-editor?color=2D7659&label=release" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/smyrna-pergamum/logbook-registry-editor?color=2D7659" alt="License: MIT"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/logbook-registry-editor?color=2D7659&label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DavidSAkbulut/logbook-registry-editor?color=2D7659" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-173C33" alt="Platform: Windows 10/11">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/smyrna-pergamum/logbook-registry-editor/total?color=2D7659" alt="Downloads"></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases"><img src="https://img.shields.io/github/downloads/DavidSAkbulut/logbook-registry-editor/total?color=2D7659" alt="Downloads"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/logbook-registry-editor/releases/latest"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/DavidSAkbulut/logbook-registry-editor/releases/latest"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a>
   &nbsp;·&nbsp; <a href="#features">Features</a>
   &nbsp;·&nbsp; <a href="#quick-start">Quick start</a>
@@ -68,7 +68,7 @@ Supported value types:
 
 ## Quick start
 
-Install the app from the latest [release](https://github.com/smyrna-pergamum/logbook-registry-editor/releases), then:
+Install the app from the latest [release](https://github.com/DavidSAkbulut/logbook-registry-editor/releases), then:
 
 1. Open **Logbook Registry Editor**.
 2. In the address bar, type a hive path such as `HKCU\Software` and press Enter.
@@ -86,7 +86,7 @@ See [Building from source](#building-from-source) for prerequisites.
 
 ## Installation
 
-Pre-built installers are published on the [Releases](https://github.com/smyrna-pergamum/logbook-registry-editor/releases) page:
+Pre-built installers are published on the [Releases](https://github.com/DavidSAkbulut/logbook-registry-editor/releases) page:
 
 - **Windows:** NSIS `.exe` installer + `.msi`
 - **Linux:** `.deb`, `.rpm`, `.AppImage`
@@ -191,7 +191,7 @@ See the [Roadmap](#roadmap) for planned fixes.
 
 ## Roadmap
 
-Planned features. Plans can change; ideas and votes are welcome in [Issues](https://github.com/smyrna-pergamum/logbook-registry-editor/issues).
+Planned features. Plans can change; ideas and votes are welcome in [Issues](https://github.com/DavidSAkbulut/logbook-registry-editor/issues).
 
 **Done**
 - [x] Real registry read / write / delete, `.reg` backup before every change, restore, audit log
@@ -232,7 +232,7 @@ If you find a security vulnerability, please use GitHub's **Security → Report 
 
 ## Changelog
 
-### v0.1.1: audit fixes ([PR #1](https://github.com/smyrna-pergamum/logbook-registry-editor/pull/1))
+### v0.1.1: audit fixes ([PR #1](https://github.com/DavidSAkbulut/logbook-registry-editor/pull/1))
 
 **Critical**
 - The write, delete and restore commands **wrote nothing to the registry**, but returned "Value saved / deleted / restored" and logged a success in the audit log. The backup file was never created either (only a file name was generated). Real winreg operations now run through `editor.rs` + `platform/windows.rs`; if the backup cannot be written the change is cancelled; failed attempts are logged as `ok: false`.
